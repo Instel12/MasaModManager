@@ -64,32 +64,32 @@
   },
   {
     "title": "2023 Chest Face",
-    "download": "https://github.com/E14O/TotallyNotRy/2023ChestFace/latest/download/2023FaceTex.dll",
+    "download": "https://github.com/E14O/TotallyNotRy/releases/2023ChestFace/latest/download/2023FaceTex.dll",
     "enabled": false,
     "legal": true
   },
   {
     "title": "Monke Phone",
-    "download": "https://github.com/E14O/developer9998/MonkePhone/latest/download/MonkePhone.dll",
+    "download": "https://github.com/E14O/developer9998/MonkePhone/releases/latest/download/MonkePhone.dll",
     "enabled": false,
     "legal": true
   },
   {
     "title": "Mono Sandbox",
-    "download": "https://github.com/developer9998/MonoSandbox/latest/download/MonoSandbox.dll",
+    "download": "https://github.com/developer9998/MonoSandbox/releases/latest/download/MonoSandbox.dll",
     "enabled": false,
     "legal": true
   },
 
   {
     "title": "Cosmetx",
-    "download": "https://github.com/Instel12/Cosmetx/latest/download/Cosmetx.dll",
+    "download": "https://github.com/Instel12/Cosmetx/releases/releases/latest/download/Cosmetx.dll",
     "enabled": false,
     "legal": false
   },
   {
     "title": "Too Much Info",
-    "download": "https://github.com/iireborn/TooMuchInfo/latest/download/TooMuchInfo.dll",
+    "download": "https://github.com/iireborn/TooMuchInfo/releases/latest/download/TooMuchInfo.dll",
     "enabled": false,
     "legal": true
   }
