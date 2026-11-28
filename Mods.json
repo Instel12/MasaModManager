@@ -1,0 +1,96 @@
+[
+  {
+    "title": "Masa",
+    "download": "https://github.com/Instel12/Masa/releases/latest/download/Masa.dll",
+    "enabled": true,
+    "legal": false
+  },
+  {
+    "title": "iiReborn",
+    "download": "https://github.com/iimenu/project/releases/latest/download/ii.Reborn.dll",
+    "enabled": false,
+    "legal": false
+  },
+
+  {
+    "title": "Gorilla Library",
+    "download": "https://github.com/GorillaTagModdingHub/GorillaLibrary/releases/latest/download/GorillaLibrary.dll",
+    "enabled": true,
+    "legal": true
+  },
+  {
+    "title": "Gorilla Library Wardrobe",
+    "download": "https://github.com/GorillaTagModdingHub/GorillaLibrary/releases/latest/download/GorillaLibrary.Wardrobe.dll",
+    "enabled": false,
+    "legal": true
+  },
+
+  {
+    "title": "Instel's Checker",
+    "download": "https://github.com/Instel12/Instels-Checker/releases/latest/download/InstelsChecker.dll",
+    "enabled": false,
+    "legal": true
+  },
+  {
+    "title": "Instel's Camera",
+    "download": "https://github.com/Instel12/InstelsCamera/releases/latest/download/InstelsCamera.dll",
+    "enabled": false,
+    "legal": true
+  },
+  {
+    "title": "Instel's Notifications",
+    "download": "https://github.com/Instel12/InstelsNotifications/releases/latest/download/InstelsNotifications.dll",
+    "enabled": false,
+    "legal": true
+  },
+
+  {
+    "title": "Gorilla Shirts",
+    "download": "https://github.com/developer9998/GorillaShirts/releases/latest/download/GorillaShirts.dll",
+    "enabled": false,
+    "legal": true
+  },
+  {
+    "title": "Gorilla Shirts",
+    "download": "https://github.com/developer9998/GorillaShirts/releases/latest/download/GorillaShirts.dll",
+    "enabled": false,
+    "legal": true
+  },
+  {
+    "title": "Gorilla Server Stats",
+    "download": "https://github.com/E14O/GorillaServerStats/releases/latest/download/GorillaServerStats.dll",
+    "enabled": false,
+    "legal": true
+  },
+  {
+    "title": "2023 Chest Face",
+    "download": "https://github.com/E14O/TotallyNotRy/2023ChestFace/latest/download/2023FaceTex.dll",
+    "enabled": false,
+    "legal": true
+  },
+  {
+    "title": "Monke Phone",
+    "download": "https://github.com/E14O/developer9998/MonkePhone/latest/download/MonkePhone.dll",
+    "enabled": false,
+    "legal": true
+  },
+  {
+    "title": "Mono Sandbox",
+    "download": "https://github.com/developer9998/MonoSandbox/latest/download/MonoSandbox.dll",
+    "enabled": false,
+    "legal": true
+  },
+
+  {
+    "title": "Cosmetx",
+    "download": "https://github.com/Instel12/Cosmetx/latest/download/Cosmetx.dll",
+    "enabled": false,
+    "legal": false
+  },
+  {
+    "title": "Too Much Info",
+    "download": "https://github.com/iireborn/TooMuchInfo/latest/download/TooMuchInfo.dll",
+    "enabled": false,
+    "legal": true
+  }
+]
