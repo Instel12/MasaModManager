@@ -11,6 +11,18 @@
     "enabled": false,
     "legal": false
   },
+  {
+    "title": "hamburbur",
+    "download": "https://github.com/hamburbur-org/hamburbur/releases/latest/download/hamburbur.dll",
+    "enabled": false,
+    "legal": false
+  },
+  {
+    "title": "Bark",
+    "download": "https://github.com/developer9998/Bark/releases/latest/download/Bark.dll",
+    "enabled": false,
+    "legal": true
+  },
 
   {
     "title": "Gorilla Library",
@@ -74,9 +86,30 @@
     "enabled": false,
     "legal": true
   },
+
   {
     "title": "Mono Sandbox",
     "download": "https://github.com/developer9998/MonoSandbox/releases/latest/download/MonoSandbox.dll",
+    "enabled": false,
+    "legal": true
+  },
+
+  {
+    "title": "ZlothY Dances",
+    "download": "https://github.com/ZlothY29IQ/ZlothYDances/releases/latest/download/ZlothYDances.dll",
+    "enabled": false,
+    "legal": true
+  },
+  {
+    "title": "Fortnite Emote Wheel",
+    "download": "https://tianjo.cc/goldentrophy/FortniteEmoteWheel/releases/latest/download/FortniteEmoteWheel.dll",
+    "enabled": false,
+    "legal": true
+  },
+
+  {
+    "title": "Walk Simulator (Illigal Version)",
+    "download": "https://github.com/Instel12/Instels-Checker/releases/latest/download/InstelsChecker.dll",
     "enabled": false,
     "legal": true
   },

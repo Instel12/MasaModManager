@@ -203,5 +203,25 @@ namespace MasaModManager
         {
             Process.Start(new ProcessStartInfo { FileName = "https://discord.gg/6gxhK3bxFq", UseShellExecute = true });
         }
+
+        private void button3_Click(object sender, EventArgs e)
+        {
+            Process.Start("explorer.exe", GamePath);
+        }
+
+        private void button4_Click(object sender, EventArgs e)
+        {
+            Process.Start("explorer.exe", Path.Combine(GamePath, "bepinex", "plugins"));
+        }
+
+        private void tabPage1_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void button5_Click(object sender, EventArgs e)
+        {
+            Process.Start(new ProcessStartInfo { FileName = "https://github.com/Instel12/MasaModManager", UseShellExecute = true });
+        }
     }
 }
