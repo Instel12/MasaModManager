@@ -119,5 +119,12 @@
     "download": "https://github.com/iireborn/TooMuchInfo/releases/latest/download/TooMuchInfo.dll",
     "enabled": false,
     "legal": true
+  },
+
+  {
+    "title": "Gorilla OS",
+    "download": "https://github.com/Instel12/GorillaOS/releases/latest/download/GorillaOS.dll",
+    "enabled": false,
+    "legal": true
   }
 ]
