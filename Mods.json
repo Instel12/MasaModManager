@@ -126,5 +126,11 @@
     "download": "https://github.com/Instel12/GorillaOS/releases/latest/download/GorillaOS.dll",
     "enabled": false,
     "legal": true
+  },
+  {
+    "title": "MonkeComputer",
+    "download": "https://github.com/Instel12/MonkeComputer/releases/latest/download/MonkeComputer.dll",
+    "enabled": false,
+    "legal": true
   }
 ]
